@@ -1,0 +1,6 @@
+{
+  "name": "ailipin",
+  "version": "1.0.0",
+  "description": "Token-saving mode for AI agents: answer first, no fluff, smallest change that fully solves the task.",
+  "contextFileName": "AGENTS.md"
+}

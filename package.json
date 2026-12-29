@@ -1,0 +1,24 @@
+{
+  "name": "ailipin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Token-saving mode for AI agents: answer first, no fluff, smallest change that fully solves the task.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "productivity",
+    "token-saving",
+    "output-style",
+    "skills",
+    "pi-package"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}

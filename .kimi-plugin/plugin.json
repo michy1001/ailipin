@@ -1,0 +1,21 @@
+{
+  "name": "ailipin",
+  "version": "1.0.0",
+  "description": "Token-saving mode for AI agents: answer first, no fluff, smallest change that fully solves the task.",
+  "author": {
+    "name": "ailipin"
+  },
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "token-saving",
+    "output-style",
+    "skills"
+  ],
+  "interface": {
+    "displayName": "ailipin",
+    "shortDescription": "Answer first. No fluff."
+  },
+  "skills": "./skills/",
+  "systemPromptPath": "./AGENTS.md"
+}
