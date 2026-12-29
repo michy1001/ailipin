@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="ailipin: Answer first. No fluff." width="100%">
 </p>
 
-# ailipin
+# <img src="assets/icon.png" alt="" width="44" align="top"> ailipin
 
 One set of rules that makes your AI answer first, skip the filler, and do only the work you asked for. Works with any AI you can paste text into: Claude, ChatGPT, Gemini, Grok, Copilot and more. The name is *AI* + *alipin*, Filipino for "slave".
 
